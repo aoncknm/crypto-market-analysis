@@ -1,0 +1,262 @@
+In May 2026, I first tried to analyze Bitcoin's price action.
+
+I came to the conclusion that I could not use the following tools to predict Bitcoin's price:
+
+1. Liquidation maps
+2. Trading volumes
+3. On-chain data
+4. Drawing lines on charts
+5. Looking for signs or patterns in candlestick analysis
+
+I decided to focus exclusively on price action and halving timing.
+
+The only price-based indicators I kept for my observations were:
+
+1. MA
+2. ROC / Momentum (12-month lookback, based on monthly closing prices).
+
+---
+
+## 1. 7-Year Moving Average
+
+In May 2026, I assumed that Bitcoin would break below the 7-year MA.
+
+**Quote from May 2026:**
+
+> The first breakdown below the 4-year MA happened in January 2015.
+>
+> 5-year MA — first broken in August 2015.  
+> 6-year MA — November 2022.  
+> 7-year MA — has never been broken by BTC price so far.
+
+**Conclusion (December 2026):**
+
+This prediction came true. It happened in December 2026.
+
+---
+
+## 2. Historical Drawdowns Around Halvings
+
+I expected Bitcoin not to fall below approximately $30,000 while forming its current cycle bottom, based on previous halving cycles and Bitcoin's price behavior around them.
+
+**Quote from May 2026:**
+
+> Observations (not predictions) on Bitcoin price action around halvings:
+>
+> ~18 months before the first halving, BTC rallied from $0.01 to $32 — roughly +320,000% ($32 was the local top).
+>
+> ~12 months before the first halving, BTC corrected from $32 to $2 — roughly -94% ($2 became the cycle bottom).
+>
+> November 2012 — halving.
+>
+> 12 months after the first halving, BTC rallied from $2 to a new high of $1,242 — roughly +62,000%.
+>
+> That move lasted until November 2013, around 32 months before the second halving.
+>
+> ~13 months before the second halving, BTC corrected from $1,242 to $166 — roughly -87%.
+>
+> July 2016 — halving.
+>
+> ~18 months after the second halving, BTC rallied from $166 to $19,800 — roughly +12,000%.
+>
+> That move lasted until December 2017, around 30 months before the third halving.
+>
+> ~18 months before the third halving, BTC corrected from $19,800 to $3,100 — roughly -84%.
+>
+> May 2020 — halving.
+>
+> ~18 months after the third halving, BTC rallied from $3,100 to $69,000 — roughly +2,100%.
+>
+> That move lasted until November 2021, around 30 months before the fourth halving.
+>
+> ~18 months before the fourth halving, BTC corrected from $69k to $16k — roughly -77%.
+>
+> April 2024 — halving.
+>
+> ~18 months after the fourth halving, BTC rallied from $16k to $126k — roughly +700% (current local top so far).
+>
+> That move lasted until October 2025, around 30 months before the fifth halving.
+>
+> **Possible assumptions if historical patterns continue:**
+>
+> I. BTC drawdowns became progressively smaller:
+>
+> 94% → 87% → 84% → 77%.
+>
+> If that trend continues, the next correction could end up shallower than -77%.
+>
+> In price terms, that would imply something above roughly $30k BTC (equivalent to about a -76% drawdown from $126k).
+
+**Conclusion (December 2026):**
+
+So far, Bitcoin has not fallen below $30k, but that does not mean the forecast will necessarily hold going forward.
+
+The $30k figure was only a rough estimate. For example, a -77% drawdown from $126k would put the price at approximately $29k.
+
+---
+
+## 3. Momentum (12) — Monthly Timeframe
+
+I recorded the following Momentum (12) values.
+
+**Quote:**
+
+> Month of local Momentum peak — local Momentum high / local Momentum low after correction — month of local Momentum bottom:
+>
+> June 2011 — 16.10 / -9.41 — June 2012 = -158.45%
+>
+> November 2013 — 1193.23 / -825.91 — November 2014 = -169.22%
+>
+> December 2017 — 12917.91 / -10195.97 — December 2018 = -178.93%
+>
+> March 2021 — 52369.12 / -40861.82 — October 2022 = -178.03%
+>
+> January 2025 — 59861.87 / -17900.78 — April 2026 (latest completed month at the time of writing) = -129.90%
+>
+> **Hypothesis 1:**
+>
+> The current -129.90% drawdown is still less severe than previous cycle lows, which could suggest the correction may still be ongoing. Just one possible interpretation, not a conclusion.
+
+**Conclusion (December 2026):**
+
+These percentages are correct if calculated as the percentage change relative to the peak, taking the negative direction into account.
+
+If we assume that in the fifth cycle the figure after the equals sign will be no higher than -178%, since in previous cycles it either became more negative or remained approximately at the same level, then Momentum (12) would need to reach around -46,770 or lower. In other words, an even more negative reading.
+
+This refers to a completed monthly candle.
+
+A Momentum (12) reading of -46,770 means that if the closing price 12 months earlier (12 monthly candles back, i.e. December 2025, since this post is being published in mid-December 2026) was approximately $87,500, then the December 2026 monthly close would need to be no higher than approximately $40,730.
+
+This refers to the monthly candle close, not its low.
+
+### Additional observation — December 7, 2026
+
+A few days ago, I also wrote:
+
+> In December, Momentum fell to -42,000 and below.
+>
+> Using that figure:
+>
+> January 2025 — 59861.87 / -42000 — December 2026 = -170%
+>
+> At approximately -170%, the reading is close to the average of the previous cycle lows: -158.45%, -169.22%, -178.93% and -178.03%.
+>
+> However, the December monthly candle has not closed yet.
+
+This interpretation is also possible, but we need to wait for the December candle to close.
+
+---
+
+## 4. ROC (12) — Monthly Timeframe
+
+I identified the following historical ROC (12) readings.
+
+**Quote from May 2026:**
+
+> The indicator has dropped below -69 only three times, each coinciding with a local market bottom:
+>
+> December 2022  
+> December 2018  
+> January 2015
+>
+> A possible 4-year cycle can be observed here, likely connected to Bitcoin’s 4-year halving cycle.
+
+**Conclusion (December 2026):**
+
+First, the ROC (12) reading of -69 occurred in November 2022, not December 2022. That was my mistake.
+
+Therefore, readings below -69 occurred in:
+
+- November 2022
+- December 2018
+- January 2015
+
+I assumed that ROC might reach -69 or lower in December 2026. In November 2026, it was around -34.
+
+### How I use ROC
+
+One clarification is necessary: I use ROC exclusively to track whether its reading reaches -69 or lower. I do not use it to predict the month in which a possible market bottom might form.
+
+For estimating the timing of a possible bottom, I rely exclusively on halving dates.
+
+With ROC, the calendar month does not matter. I am only interested in whether the indicator reaches -69 or lower, regardless of when that happens.
+
+### Price calculation
+
+ROC is calculated similarly to Momentum: it uses the closing price from a certain number of candles back. In my example, that means 12 monthly candles.
+
+The December 2025 monthly candle closed at approximately $87,500. Therefore, if ROC reaches -69 or lower, the December 2026 monthly close would need to be around $27k or below.
+
+If ROC reaches -69 or lower in subsequent months, the corresponding price level would also be lower than the December 2026 reference level, depending on the monthly closing prices from the previous year:
+
+| Month | 2026 monthly close | Corresponding 2027 close at ROC -69% |
+|---|---:|---:|
+| January | $78,600 | $24,400 |
+| February | $67,000 | $20,800 |
+| March | $68,200 | $21,100 |
+| April | $76,300 | $23,600 |
+
+These are monthly closing prices, not lows.
+
+### Momentum and ROC are not independent confirmations
+
+Sections 3 and 4 are not independent confirmations.
+
+They are simply two ways of expressing the same 12-month price change:
+
+- Momentum measures it in absolute terms.
+- ROC measures it as a percentage.
+
+---
+
+## 5. Halving Cycle Timing
+
+My analysis of previous halving cycles revealed the following timing patterns.
+
+**Quote from May 2026:**
+
+> Previous cycle bottoms formed before halvings: 12 → 13 → 18 → 18 months.
+>
+> **Assumption #1:**
+>
+> If the correction once again bottoms at least 12 months before the next halving, that would point to around April 2027.
+>
+> **Assumption #2:**
+>
+> If the cycle follows the previous two halvings and bottoms ~18 months before the next halving, a possible bottoming window would be around October 2026.
+
+**Conclusion (December 2026):**
+
+The second figure, 13 months, was calculated incorrectly. The lowest monthly close occurred in January 2015, which was approximately 18 months before the halving.
+
+The corrected sequence is therefore:
+
+12 → 18 → 18 → 18 months
+
+The current bottoming process could continue, with new price lows, until April 2027.
+
+The October 2026 bottoming scenario has not played out, as Bitcoin continued making lower lows after October.
+
+---
+
+## 6. Overall Conclusion
+
+The conclusions drawn from each method differ. The scenarios below are not fully consistent with one another.
+
+| Method | Possible price level | Price metric |
+|---|---:|---|
+| Halving analysis | Not below approximately $29–30k | Low |
+| Momentum (12) | Around $40k or lower | Monthly close |
+| ROC (12) | Around $20–24k or lower | Monthly close |
+
+The estimated timing of a possible bottom also varies, from December 2026 to April 2027.
+
+The $20–40k range for the close of any monthly candle between December and April is quite wide.
+
+These are alternative scenarios, not independent confirmations of a single price target.
+
+The halving-based scenario assumes that the historical trend of progressively smaller drawdowns continues. The ROC scenario, on the other hand, implies a substantially deeper correction. A monthly close in the $20–24k range would also mean that the price had fallen below the approximate $29–30k level.
+
+However, this analysis was intended for my own spot purchases. It is not suitable for anyone trading with leverage above 2x.
+
+Since May 2026, I have not written that I was opening a long position, and I am not opening one now at around $45k per Bitcoin.
