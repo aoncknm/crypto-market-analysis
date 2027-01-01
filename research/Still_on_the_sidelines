@@ -1,0 +1,68 @@
+> No Bitcoin long positions opened in 2026. Still on the sidelines.
+
+This is based on the analysis I published in May 2026.
+
+## Methodology
+
+Following the 7-year MA crossover, I’ve been tracking **Momentum (12)** and **ROC (12)** on the monthly timeframe.
+
+Both indicators follow the same underlying logic, so I treat them as a single signal.
+
+---
+
+## 1. Momentum (12)
+
+Historical cycle data:
+
+| Local Peak | Peak Value | Post-Correction Low | Local Bottom | Change |
+|:---|---:|---:|:---|---:|
+| June 2011 | 16.10 | -9.41 | June 2012 | -158.45% |
+| November 2013 | 1,193.23 | -825.91 | November 2014 | -169.22% |
+| December 2017 | 12,917.91 | -10,195.97 | December 2018 | -178.93% |
+| March 2021 | 52,369.12 | -40,861.82 | October 2022 | -178.03% |
+| January 2025 | 59,861.87 | -38,223.81 | December 2026 | -163.82% |
+
+*Percentage change is measured against the local peak, with the negative direction preserved.*
+
+### Historical readings
+
+1. -158.45%
+2. -169.22%
+3. -178.93%
+4. -178.03%
+5. -163.82%
+
+The first four readings averaged **-171.16%**.
+
+The historical sequence shows an overall move toward more negative readings, with a deviation of approximately 1% between the third and fourth cycles.
+
+---
+
+## 2. ROC (12)
+
+ROC has fallen below **-69** only three times in its recorded history:
+
+- January 2015
+- December 2018
+- November 2022
+
+Each occurrence coincided with a local market bottom.
+
+**December 2026 reading:**
+
+ROC (12) = -43.66
+
+---
+
+## 3. Execution Plan
+
+**Target entry:**
+
+asset: BTC
+direction: LONG
+entry_price: $24,400
+month: January 2027
+
+The limit order will remain at $24,400.
+
+Once the January monthly candle closes, I’ll reassess and adjust the order if it hasn't been filled.
